@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ouverture de compte</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+.wrapper{
+    display:flex;
+    justify-content:center;
+    padding:70px 20px;
+}
+
+.form-box{
+    background:#fff;
+    width:100%;
+    max-width:1100px;
+    padding:60px 70px;
+    border-radius:6px;
+    box-shadow:0 5px 25px rgba(0,0,0,0.08);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.header h1{
+    font-size:26px;
+    letter-spacing:1px;
+    margin:0;
+    color:#111311;
+    font-weight:600;
+}
+logo{
+    width:60px;
+    height:60px;
+    background:#2E7D32;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:20px;
+    margin:0 auto 10px auto;
+    border-radius:5px;
+}
+.header h2{
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+
+.header p{
+    margin-top:10px;
+    color:#777;
+    font-size:15px;
+}
+
+.row{
+    display:flex;
+    gap:40px;
+    margin-bottom:35px;
+}
+
+.group{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    font-size:14px;
+    margin-bottom:8px;
+    color:#2E7D32;
+    font-weight:500;
+}
+
+input, select{
+    border:none;
+    border-bottom:1px solid #ccc;
+    height:42px;
+    padding:5px 0;
+    font-size:14px;
+    background:transparent;
+}
+
+input::placeholder{
+    color:#aaa;
+    font-size:13px;
+}
+
+input:focus, select:focus{
+    outline:none;
+    border-bottom:2px solid #2E7D32;
+}
+
+.full{
+    margin-bottom:40px;
+}
+
+.btn-area{
+    display:flex;
+    justify-content:flex-end;
+}
+
+button{
+    background:#2E7D32;
+    border:none;
+    color:#fff;
+    padding:12px 50px;
+    border-radius:25px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+@media(max-width:900px){
+    .row{
+        flex-direction:column;
+        gap:25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+<div class="form-box">
+
+    <div class="header">
+        <h1>OUVERTURE DE COMPTE EN LIGNE</h1>
+        <p>Créez votre compte en quelques minutes</p>
+    </div>
+
+    <form>
+
+        <div class="row">
+            <div class="group">
+                <label>Nom *</label>
+                <input type="text" placeholder="Tapez votre nom">
+            </div>
+
+            <div class="group">
+                <label>Prénom *</label>
+                <input type="text" placeholder="Tapez votre prénom">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="group">
+                <label>Numéro de téléphone *</label>
+                <input type="text" placeholder="Tapez votre numéro de téléphone">
+            </div>
+
+            <div class="group">
+                <label>Date de naissance *</label>
+                <input type="text" placeholder="Tapez votre date de naissance">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="group">
+                <label>Adresse email (Login) *</label>
+                <input type="email" placeholder="Tapez votre adresse email">
+            </div>
+
+            <div class="group">
+                <label>Confirmation email *</label>
+                <input type="email" placeholder="Tapez votre adresse email à nouveau">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="group">
+                <label>Mot de passe *</label>
+                <input type="password" placeholder="Tapez votre mot de passe">
+            </div>
+
+            <div class="group">
+                <label>Confirmation de mot de passe *</label>
+                <input type="password" placeholder="Tapez votre mot de passe à nouveau">
+            </div>
+        </div>
+
+        <div class="group full">
+            <label>Civilité *</label>
+            <select>
+                <option>Choisissez votre civilité</option>
+                <option>Monsieur</option>
+                <option>Madame</option>
+            </select>
+        </div>
+
+        <div class="btn-area">
+            <button type="submit">Suivant</button>
+        </div>
+
+    </form>
+
+</div>
+</div>
+
+</body>
+</html>
